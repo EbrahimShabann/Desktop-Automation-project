@@ -1,0 +1,22 @@
+[project]
+name = "desktop-automation"
+version = "0.1.0"
+description = "Vision-Based Desktop Automation with Semantic Grounding"
+requires-python = ">=3.9"
+dependencies = [
+    "easyocr",
+    "opencv-python",
+    "pyautogui",
+    "requests",
+    "pygetwindow",
+    "pillow",
+    "anthropic",
+    "google-genai"
+]
+
+[tool.uv]
+managed = true
+
+dev-dependencies = [
+    "pyinstaller"
+]
