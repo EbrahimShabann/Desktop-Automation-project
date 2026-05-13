@@ -410,10 +410,10 @@ def main():
         for attempt in range(3):
             logging.info(f"Grounding attempt {attempt + 1}/3...")
             # Capture and save a screenshot for the VLM to analyze
-            screenshot = ImageGrab.grab()
-            screenshot_file = os.path.join(TARGET_Screenshots, f"grounding_attempt_{attempt + 1}.png")
-            screenshot.save(screenshot_file)
-            x, y = ground_icon_vlm("Notepad desktop icon", screenshot_file)
+            # screenshot = ImageGrab.grab()
+            # screenshot_file = os.path.join(TARGET_Screenshots, f"grounding_attempt_{attempt + 1}.png")
+            # screenshot.save(screenshot_file)
+            x, y = ground_notepad_icon();  # ground_icon_vlm("Notepad desktop icon", screenshot_file)
             if x is not None and y is not None:
                 target_x, target_y = x, y
                 break
@@ -461,7 +461,7 @@ def main():
         pyautogui.write(file_path, interval=0.02)
         time.sleep(0.5)
         pyautogui.press('enter')
-        handle_existing_file_in_dialog()
+        # handle_existing_file_in_dialog()
         time.sleep(1) # Wait for disk write
         
         # 6. Close Notepad completely
